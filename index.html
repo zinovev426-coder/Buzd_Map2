@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Буздякский район — GeoTIFF Viewer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Шрифт Rubik -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Leaflet + GeoRaster -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/proj4@2.11.0/dist/proj4.js"></script>
+  <script src="https://unpkg.com/georaster@1.6.0/dist/georaster.browser.bundle.min.js"></script>
+  <script src="https://unpkg.com/georaster-layer-for-leaflet@3.10.0/dist/georaster-layer-for-leaflet.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Фиолетовая шапка сайта -->
+  <header class="layer-controls">
+    <div class="logo">🗺 Буздякский район</div>
+
+    <div id="raster-buttons" class="raster-group"></div>
+
+    <div class="layer-group">
+      <button type="button" class="layer-btn" data-vector="points">Точки</button>
+      <button type="button" class="layer-btn" data-vector="lines">Линии</button>
+      <button type="button" class="layer-btn" data-vector="polygons">Полигоны</button>
+      <button type="button" id="clear-vectors" class="layer-btn">Очистить</button>
+    </div>
+
+    <div class="layer-group">
+      <button type="button" id="saga-btn" class="layer-btn saga-btn">🧰 SAGA GIS</button>
+      <button type="button" id="fullscreen-btn" class="layer-btn" title="Полный экран">⛶</button>
+      <a class="nav-link" href="info.html">О проекте</a>
+      <a class="nav-link" href="https://ru.wikipedia.org/wiki/Буздякский_район" target="_blank" rel="noopener">Википедия</a>
+    </div>
+  </header>
+
+  <!-- Карта -->
+  <div id="map"></div>
+
+  <!-- Инфо-панель справа -->
+  <div class="info" id="info">
+    <h4>GeoTIFF Viewer</h4>
+    <div id="active-file">Файл: не выбран</div>
+
+    <div class="opacity-control">
+      <label for="opacity-slider">Прозрачность: <span id="opacity-value">90%</span></label>
+      <input type="range" id="opacity-slider" min="0" max="100" value="90">
+    </div>
+
+    <div class="mini-section">
+      <span class="mini-label">Подложка</span>
+      <div class="mini-row">
+        <button type="button" class="mini-btn on" data-base="osm">Карта</button>
+        <button type="button" class="mini-btn" data-base="satellite">Спутник</button>
+        <button type="button" class="mini-btn" data-base="topo">Топо</button>
+      </div>
+    </div>
+
+    <div class="mini-section">
+      <span class="mini-label">Фильтры</span>
+      <div class="mini-row">
+        <button type="button" class="mini-btn" id="btn-bright">Яркость +</button>
+        <button type="button" class="mini-btn" id="btn-contrast">Контраст</button>
+        <button type="button" class="mini-btn" id="btn-grid">Сетка</button>
+      </div>
+    </div>
+
+    <div class="mini-section">
+      <button type="button" class="mini-btn" id="btn-symbols" style="width: 100%;">Знаки ★ / ┅</button>
+    </div>
+
+    <div class="mini-section color-row">
+      <label for="poly-color">Цвет полигонов</label>
+      <input type="color" id="poly-color" value="#7b1fa2">
+    </div>
+
+    <div class="coords" id="coords">Координаты: наведите на карту</div>
+  </div>
+
+  <!-- Легенда внизу справа -->
+  <div class="legend" id="legend" style="display: none;">
+    <h4 id="legend-title">Легенда</h4>
+    <div class="legend-bar" id="legend-bar"></div>
+    <div class="legend-labels">
+      <span id="legend-min">Низко</span>
+      <span id="legend-max">Высоко</span>
+    </div>
+  </div>
+
+  <!-- Окно SAGA GIS слева -->
+  <div id="saga-panel" class="saga-panel hidden">
+    <div class="saga-head">
+      <b>🧰 SAGA GIS — наложение слоёв</b>
+      <button type="button" id="saga-close" class="saga-close" title="Закрыть">✕</button>
+    </div>
+    <div class="saga-cols">
+      <span>Слой</span>
+      <span>Прозрачность</span>
+    </div>
+    <div id="saga-list"></div>
+    <div class="saga-foot">
+      <button type="button" id="saga-apply" class="saga-apply">Добавить на карту</button>
+      <button type="button" id="saga-clear">Убрать всё</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1534 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-19T05:47:51Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/337839253",
+      "properties": {
+        "@id": "node/337839253",
+        "addr:country": "RU",
+        "addr:district": "Буздякский район",
+        "addr:region": "Башкортостан",
+        "name": "Буздяк",
+        "name:ar": "بوزدياك",
+        "name:ba": "Бүздәк",
+        "name:ca": "Buzdjak",
+        "name:de": "Busdjak",
+        "name:en": "Buzdyak",
+        "name:fa": "بوزدیاک",
+        "name:ha": "Buzdyak",
+        "name:hy": "Բուզդյակ",
+        "name:it": "Buzdjak",
+        "name:ja": "ブズジャク",
+        "name:ka": "ბუზდიაკი",
+        "name:ky": "Буздяк",
+        "name:pl": "Buzdiak",
+        "name:ru": "Буздяк",
+        "name:ru:word_stress": "Буздя́к",
+        "name:sr": "Буздјак",
+        "name:tt": "Бүздәк",
+        "official_status": "ru:село",
+        "place": "town",
+        "population": "10450",
+        "source": "vmap0",
+        "wikidata": "Q1058293",
+        "wikipedia": "ru:Буздяк"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5323993,
+          54.5696389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240626",
+      "properties": {
+        "@id": "node/803240626",
+        "name": "Урзайбаш",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058132",
+        "wikipedia": "ru:Урзайбаш"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3751252,
+          54.6986868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240629",
+      "properties": {
+        "@id": "node/803240629",
+        "name": "Киязибаш",
+        "place": "hamlet",
+        "wikidata": "Q1058192",
+        "wikipedia": "ru:Киязибаш"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.2942234,
+          54.7093544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240630",
+      "properties": {
+        "@id": "node/803240630",
+        "name": "Старый Буздяк",
+        "place": "village",
+        "wikidata": "Q1059806",
+        "wikipedia": "ru:Старый Буздяк"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5448337,
+          54.6155527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240634",
+      "properties": {
+        "@id": "node/803240634",
+        "name": "Новоактау",
+        "place": "hamlet",
+        "wikidata": "Q1058488",
+        "wikipedia": "ru:Новоактау"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3483947,
+          54.7566503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240638",
+      "properties": {
+        "@id": "node/803240638",
+        "name": "Ярдам",
+        "place": "hamlet",
+        "wikidata": "Q1059619",
+        "wikipedia": "ru:Ярдам (Башкортостан)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6508062,
+          54.9209849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240640",
+      "properties": {
+        "@id": "node/803240640",
+        "name": "Якупово",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058329",
+        "wikipedia": "ru:Якупово (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5375289,
+          54.8159072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240641",
+      "properties": {
+        "@id": "node/803240641",
+        "name": "Идяшбаш",
+        "place": "hamlet",
+        "wikidata": "Q1059788",
+        "wikipedia": "ru:Идяшбаш"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3247737,
+          54.8671662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240642",
+      "properties": {
+        "@id": "node/803240642",
+        "name": "Каранай",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1058207",
+        "wikipedia": "ru:Каранай"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3647457,
+          54.3665903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240645",
+      "properties": {
+        "@id": "node/803240645",
+        "name": "Володарское",
+        "place": "hamlet",
+        "wikidata": "Q1058348",
+        "wikipedia": "ru:Володарское (Башкортостан)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5369423,
+          54.7616237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240647",
+      "properties": {
+        "@id": "node/803240647",
+        "name": "Кызыл-Яр",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1059854",
+        "wikipedia": "ru:Кызыл-Яр (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4670565,
+          54.904206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240648",
+      "properties": {
+        "@id": "node/803240648",
+        "name": "Ишменево",
+        "place": "hamlet",
+        "wikidata": "Q1058254",
+        "wikipedia": "ru:Ишменево (Башкортостан)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5311504,
+          54.6926439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240650",
+      "properties": {
+        "@id": "node/803240650",
+        "name": "Михайловка",
+        "name:lt": "Michailovka",
+        "name:pl": "Michałówka",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1057989",
+        "wikipedia": "ru:Михайловка (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6341819,
+          54.5108357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240654",
+      "properties": {
+        "@id": "node/803240654",
+        "name": "Ахун",
+        "place": "village",
+        "wikidata": "Q1058941",
+        "wikipedia": "ru:Ахун (село)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.647078,
+          54.853362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240656",
+      "properties": {
+        "@id": "node/803240656",
+        "name": "Большая Устюба",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1059193",
+        "wikipedia": "ru:Большая Устюба"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.379368,
+          54.5721146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240660",
+      "properties": {
+        "@id": "node/803240660",
+        "name": "Анновка",
+        "place": "hamlet",
+        "wikidata": "Q1058098",
+        "wikipedia": "ru:Анновка (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4877472,
+          54.4146588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240661",
+      "properties": {
+        "@id": "node/803240661",
+        "name": "Арсланово",
+        "name:ru": "Арсланово",
+        "official_status": "ru:село",
+        "place": "village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3962557,
+          54.6549396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240663",
+      "properties": {
+        "@id": "node/803240663",
+        "name": "Письмянтамак",
+        "place": "hamlet",
+        "wikidata": "Q1058947",
+        "wikipedia": "ru:Письмянтамак"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6472188,
+          54.9051066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240665",
+      "properties": {
+        "@id": "node/803240665",
+        "name": "хозяйства заготскота",
+        "official_status": "ru:деревня",
+        "place": "hamlet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.663808,
+          54.6335021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240666",
+      "properties": {
+        "@id": "node/803240666",
+        "name": "Шланлыкулево",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1058389",
+        "wikipedia": "ru:Шланлыкулево"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4431888,
+          54.599225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240668",
+      "properties": {
+        "@id": "node/803240668",
+        "name": "Чишма",
+        "place": "hamlet",
+        "wikidata": "Q1060170",
+        "wikipedia": "ru:Чишма (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6658561,
+          54.9079264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240670",
+      "properties": {
+        "@id": "node/803240670",
+        "name": "Туктаркуль",
+        "place": "hamlet",
+        "wikidata": "Q1058421",
+        "wikipedia": "ru:Туктаркуль"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6452547,
+          54.5712662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240672",
+      "properties": {
+        "@id": "node/803240672",
+        "name": "Сергеевка",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058393",
+        "wikipedia": "ru:Сергеевка (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6374437,
+          54.5851004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240677",
+      "properties": {
+        "@id": "node/803240677",
+        "alt_name": "Сарайгировского отделения Уртакульского",
+        "name": "Сарайгировского отделения Уртакульского совхоза",
+        "place": "hamlet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4510895,
+          54.4603923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240678",
+      "properties": {
+        "@id": "node/803240678",
+        "name": "Сыртланово",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1057941",
+        "wikipedia": "ru:Сыртланово (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.654607,
+          54.5431622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240680",
+      "properties": {
+        "@id": "node/803240680",
+        "name": "Картамак",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1059291",
+        "wikipedia": "ru:Картамак"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4731277,
+          54.8152956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240682",
+      "properties": {
+        "@id": "node/803240682",
+        "name": "Гафури",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058228",
+        "wikipedia": "ru:Гафури (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6410844,
+          54.5505994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240687",
+      "properties": {
+        "@id": "node/803240687",
+        "name": "Клятаяк",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1058554",
+        "wikipedia": "ru:Клятаяк"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3917591,
+          54.3402535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240688",
+      "properties": {
+        "@id": "node/803240688",
+        "name": "Старый Карбаш",
+        "place": "hamlet",
+        "wikidata": "Q1059480",
+        "wikipedia": "ru:Старый Карбаш"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4409791,
+          54.7984699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240689",
+      "properties": {
+        "@id": "node/803240689",
+        "name": "Ташлыкуль",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058882",
+        "wikipedia": "ru:Ташлыкуль (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5365594,
+          54.5083716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240691",
+      "properties": {
+        "@id": "node/803240691",
+        "name": "Бакча",
+        "place": "hamlet",
+        "wikidata": "Q1059224",
+        "wikipedia": "ru:Бакча"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.573454,
+          54.9393244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240693",
+      "properties": {
+        "@id": "node/803240693",
+        "name": "Новокилимово",
+        "place": "hamlet",
+        "wikidata": "Q1058614",
+        "wikipedia": "ru:Новокилимово"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6211308,
+          54.5000443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240694",
+      "properties": {
+        "@id": "node/803240694",
+        "name": "Ялтыркулбаш",
+        "place": "hamlet",
+        "wikidata": "Q1058041",
+        "wikipedia": "ru:Ялтыркулбаш"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5953427,
+          54.8004829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240696",
+      "properties": {
+        "@id": "node/803240696",
+        "name": "Киска-Елга",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1059663",
+        "wikipedia": "ru:Киска-Елга (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.485746,
+          54.5452856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240698",
+      "properties": {
+        "@id": "node/803240698",
+        "name": "Кызыл-Елга",
+        "place": "hamlet",
+        "wikidata": "Q1057913",
+        "wikipedia": "ru:Кызыл-Елга"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3387237,
+          54.7185473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240702",
+      "properties": {
+        "@id": "node/803240702",
+        "name": "Никольское",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1058050",
+        "wikipedia": "ru:Никольское (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5652955,
+          54.454371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240704",
+      "properties": {
+        "@id": "node/803240704",
+        "name": "Сабаево",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1059913",
+        "wikipedia": "ru:Сабаево (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4575048,
+          54.873333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240706",
+      "properties": {
+        "@id": "node/803240706",
+        "name": "Каразирек",
+        "place": "hamlet",
+        "wikidata": "Q1059958",
+        "wikipedia": "ru:Каразирек"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4643718,
+          54.9369894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240708",
+      "properties": {
+        "@id": "node/803240708",
+        "name": "Шарбаш",
+        "place": "hamlet",
+        "wikidata": "Q1058651",
+        "wikipedia": "ru:Шарбаш (деревня)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5240992,
+          54.7513997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240713",
+      "properties": {
+        "@id": "node/803240713",
+        "name": "Канлы-Туркеево",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058500",
+        "wikipedia": "ru:Канлы-Туркеево"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4469738,
+          54.379955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240716",
+      "properties": {
+        "@id": "node/803240716",
+        "name": "Кискакулбаш",
+        "place": "hamlet",
+        "wikidata": "Q1059876",
+        "wikipedia": "ru:Кискакулбаш"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5620544,
+          54.8645543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240717",
+      "properties": {
+        "@id": "node/803240717",
+        "name": "Батырша-Кубово",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1059489",
+        "wikipedia": "ru:Батырша-Кубово"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3539247,
+          54.4656142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240719",
+      "properties": {
+        "@id": "node/803240719",
+        "name": "Старые Богады",
+        "name:ba": "Иҫке Боғаҙы",
+        "name:ce": "Стари Богады",
+        "name:en": "Staryye Bogady",
+        "name:fa": "استاریه بوگادی",
+        "name:hy": "Ստարիե Բոգադի",
+        "name:ka": "სტარიე-ბოგადი",
+        "name:ky": "Старые Богады",
+        "name:tt": "Иске Богады",
+        "name:uk": "Старі Богади",
+        "place": "village",
+        "wikidata": "Q1058458",
+        "wikipedia": "ru:Старые Богады"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4535178,
+          54.6333535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240724",
+      "properties": {
+        "@id": "node/803240724",
+        "name": "Старотавларово",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1060097",
+        "wikipedia": "ru:Старотавларово"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4081707,
+          54.8178578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240726",
+      "properties": {
+        "@id": "node/803240726",
+        "name": "Юлдузлы",
+        "place": "hamlet",
+        "wikidata": "Q1058688",
+        "wikipedia": "ru:Юлдузлы"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3267753,
+          54.610042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240727",
+      "properties": {
+        "@id": "node/803240727",
+        "name": "Нижняя Чатра",
+        "place": "hamlet",
+        "wikidata": "Q1060392",
+        "wikipedia": "ru:Нижняя Чатра"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.698228,
+          54.9510164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240729",
+      "properties": {
+        "@id": "node/803240729",
+        "name": "Килимово",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058713",
+        "wikipedia": "ru:Килимово"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.615389,
+          54.7701403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240733",
+      "properties": {
+        "@id": "node/803240733",
+        "name": "Кузьминка",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1058656",
+        "wikipedia": "ru:Кузьминка (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4911162,
+          54.4083152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240735",
+      "properties": {
+        "@id": "node/803240735",
+        "name": "Усмановский",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1059922",
+        "wikipedia": "ru:Усмановский"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6948969,
+          54.8314117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240737",
+      "properties": {
+        "@id": "node/803240737",
+        "name": "Хазиман",
+        "place": "hamlet",
+        "wikidata": "Q1058976",
+        "wikipedia": "ru:Хазиман"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4140912,
+          54.8968031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240739",
+      "properties": {
+        "@id": "node/803240739",
+        "name": "Староактау",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058478",
+        "wikipedia": "ru:Староактау"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4584621,
+          54.7148896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240743",
+      "properties": {
+        "@id": "node/803240743",
+        "name": "Новотавларово",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1059495",
+        "wikipedia": "ru:Новотавларово (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3520667,
+          54.8250679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240744",
+      "properties": {
+        "@id": "node/803240744",
+        "name": "Ураново",
+        "place": "village",
+        "wikidata": "Q4775450",
+        "wikipedia": "ru:Ураново"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4825646,
+          54.7051128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240745",
+      "properties": {
+        "@id": "node/803240745",
+        "name": "Шигайкулбаш",
+        "place": "hamlet",
+        "wikidata": "Q1058605",
+        "wikipedia": "ru:Шигайкулбаш"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5642582,
+          54.8196801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240746",
+      "properties": {
+        "@id": "node/803240746",
+        "name": "Каран",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058640",
+        "wikipedia": "ru:Каран (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.500168,
+          54.6997713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240750",
+      "properties": {
+        "@id": "node/803240750",
+        "name": "Биек",
+        "place": "hamlet",
+        "wikidata": "Q1059657",
+        "wikipedia": "ru:Биек"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5999907,
+          54.9358009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240751",
+      "properties": {
+        "@id": "node/803240751",
+        "name": "Казаклар-Кубово",
+        "place": "hamlet",
+        "wikidata": "Q1059766",
+        "wikipedia": "ru:Казаклар-Кубово"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3272136,
+          54.457589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240753",
+      "properties": {
+        "@id": "node/803240753",
+        "name": "Каранбаш",
+        "place": "hamlet",
+        "wikidata": "Q1058960",
+        "wikipedia": "ru:Каранбаш (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3196341,
+          54.5397598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240755",
+      "properties": {
+        "@id": "node/803240755",
+        "name": "Телякей-Кубово",
+        "place": "hamlet",
+        "wikidata": "Q1058282",
+        "wikipedia": "ru:Телякей-Кубово"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3469142,
+          54.4376314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240757",
+      "properties": {
+        "@id": "node/803240757",
+        "name": "Кузеево",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058917",
+        "wikipedia": "ru:Кузеево (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.613126,
+          54.8774436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240763",
+      "properties": {
+        "@id": "node/803240763",
+        "name": "Байраш",
+        "place": "hamlet",
+        "wikidata": "Q1048710",
+        "wikipedia": "ru:Байраш"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5164912,
+          54.6975119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240764",
+      "properties": {
+        "@id": "node/803240764",
+        "name": "Юрактау",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1058644",
+        "wikipedia": "ru:Юрактау (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6132825,
+          54.6729806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240767",
+      "properties": {
+        "@id": "node/803240767",
+        "name": "Копей-Кубово",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q4232272",
+        "wikipedia": "ru:Копей-Кубово"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3706109,
+          54.5243341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240768",
+      "properties": {
+        "@id": "node/803240768",
+        "name": "Таллыкулево",
+        "place": "village",
+        "wikidata": "Q1058593",
+        "wikipedia": "ru:Таллыкулево"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3754499,
+          54.4103509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240772",
+      "properties": {
+        "@id": "node/803240772",
+        "name": "Амирово",
+        "name:ba": "Әмир",
+        "name:ce": "Амирово",
+        "name:en": "Amirovo",
+        "name:fa": "امیروو",
+        "name:hy": "Ամիրովո",
+        "name:ka": "ამიროვო",
+        "name:kk": "Амир",
+        "name:ky": "Амир",
+        "name:tt": "Әмир",
+        "name:uk": "Амірово",
+        "place": "village",
+        "source": "GNS",
+        "wikidata": "Q1058589",
+        "wikipedia": "ru:Амирово (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5547012,
+          54.6851242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240774",
+      "properties": {
+        "@id": "node/803240774",
+        "name": "Тюрюшево",
+        "place": "village",
+        "population": "722",
+        "population:date": "2010",
+        "source": "GNS",
+        "wikidata": "Q1060289",
+        "wikipedia": "ru:Тюрюшево"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5664827,
+          54.9082609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240776",
+      "properties": {
+        "@id": "node/803240776",
+        "name": "Старый Шигай",
+        "place": "hamlet",
+        "wikidata": "Q1059452",
+        "wikipedia": "ru:Старый Шигай"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4969304,
+          54.8500904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240781",
+      "properties": {
+        "@id": "node/803240781",
+        "name": "Кубяк",
+        "place": "village",
+        "wikidata": "Q1059242",
+        "wikipedia": "ru:Кубяк (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4306172,
+          54.8212693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240783",
+      "properties": {
+        "@id": "node/803240783",
+        "name": "Урал",
+        "name:ja": "ウラル",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1058374",
+        "wikipedia": "ru:Урал (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6272514,
+          54.6870281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240785",
+      "properties": {
+        "@id": "node/803240785",
+        "name": "Новый Шигай",
+        "place": "hamlet",
+        "wikidata": "Q1059544",
+        "wikipedia": "ru:Новый Шигай"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3835996,
+          54.8969326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240787",
+      "properties": {
+        "@id": "node/803240787",
+        "name": "Иштиряк",
+        "place": "hamlet",
+        "wikidata": "Q1053712",
+        "wikipedia": "ru:Иштиряк (Башкортостан)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3470336,
+          54.6004679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240788",
+      "properties": {
+        "@id": "node/803240788",
+        "name": "Сабанаево",
+        "place": "hamlet",
+        "wikidata": "Q2093088",
+        "wikipedia": "ru:Сабанаево (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4678385,
+          54.7434475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240791",
+      "properties": {
+        "@id": "node/803240791",
+        "name": "Чулпан",
+        "place": "hamlet",
+        "wikidata": "Q1058954",
+        "wikipedia": "ru:Чулпан (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4880267,
+          54.5693012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240792",
+      "properties": {
+        "@id": "node/803240792",
+        "name": "Тугаево",
+        "place": "hamlet",
+        "source": "GNS",
+        "wikidata": "Q1059723",
+        "wikipedia": "ru:Тугаево (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3815981,
+          54.8703051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/803240795",
+      "properties": {
+        "@id": "node/803240795",
+        "name": "Вознесенка",
+        "place": "hamlet",
+        "wikidata": "Q1058162",
+        "wikipedia": "ru:Вознесенка (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5477024,
+          54.5327301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1223433338",
+      "properties": {
+        "@id": "node/1223433338",
+        "addr:country": "RU",
+        "addr:district": "Буздякский район",
+        "addr:postcode": "452728",
+        "addr:region": "Башкортостан",
+        "name": "Севадыбашево",
+        "name:ru": "Севадыбашево",
+        "place": "village",
+        "wikidata": "Q1059320",
+        "wikipedia": "ru:Севадыбашево"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.65244,
+          54.963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1965049795",
+      "properties": {
+        "@id": "node/1965049795",
+        "addr:postcode": "452719",
+        "name": "Восточное",
+        "place": "village",
+        "population": "436",
+        "wikidata": "Q26970399",
+        "wikipedia": "ru:Восточное (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5693776,
+          54.6491784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3787343256",
+      "properties": {
+        "@id": "node/3787343256",
+        "name": "Комсомол",
+        "old_name": "Кмсомольское отделение Буздякского совхоза",
+        "place": "village",
+        "wikidata": "Q1058661",
+        "wikipedia": "ru:Комсомол (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6728189,
+          54.5556821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3787343257",
+      "properties": {
+        "@id": "node/3787343257",
+        "name": "Рассвет",
+        "old_name": "политотделовское отделение Буздякского совхоза",
+        "place": "hamlet",
+        "wikidata": "Q1058169",
+        "wikipedia": "ru:Рассвет (Буздякский район)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.7603431,
+          54.4697637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3787343258",
+      "properties": {
+        "@id": "node/3787343258",
+        "name": "Уртакуль",
+        "place": "village",
+        "wikidata": "Q1059266",
+        "wikipedia": "ru:Уртакуль"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4618579,
+          54.5138755
+        ]
+      }
+    }
+  ]
+}

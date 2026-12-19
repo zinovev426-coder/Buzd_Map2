@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>О проекте — Буздякский район</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Rubik', Arial, sans-serif;
+      background: #f5f3f7;
+      color: #222;
+      line-height: 1.6;
+    }
+    .header {
+      height: 64px;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(90deg, #4a148c, #7b1fa2);
+      color: #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    }
+    .logo { font-size: 20px; font-weight: 700; }
+    .back-btn {
+      padding: 8px 16px;
+      background: #fff;
+      color: #6a1b9a;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+      transition: opacity 0.15s;
+    }
+    .back-btn:hover { opacity: 0.9; }
+    .container {
+      max-width: 860px;
+      margin: 32px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    }
+    h1 { color: #4a148c; font-size: 24px; margin-bottom: 10px; }
+    h2 { color: #6a1b9a; font-size: 18px; margin-bottom: 12px; }
+    p { margin-bottom: 10px; color: #333; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid #ece6f2;
+    }
+    th {
+      background: #f3e5f5;
+      color: #4a148c;
+      font-weight: 600;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: #6a1b9a; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🗺 Буздякский район</div>
+    <a class="back-btn" href="index.html">← Вернуться к карте</a>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Веб-карта Буздякского района</h1>
+      <p>
+        Интерактивное веб-приложение для просмотра и анализа спутниковых снимков, геологической карты,
+        цифровой модели рельефа и векторных объектов на территории Буздякского района (Республика Башкортостан).
+      </p>
+      <p>
+        Реализованы: фиолетовая шапка с меню, инструмент наложения слоёв SAGA GIS, переключение подложек,
+        фильтры яркости и контраста, координатная сетка, условные знаки, палитра полигонов, ползунок прозрачности
+        и динамическая легенда.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Используемые слои и источники данных</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Слой</th>
+            <th>Описание</th>
+            <th>Источник</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Граница района</strong></td>
+            <td>Административный контур Буздякского района (GeoJSON)</td>
+            <td>OpenStreetMap (отношение 398519)</td>
+          </tr>
+          <tr>
+            <td><strong>Геология</strong></td>
+            <td>Векторный слой геологических отложений (P2u, P2kz, Q — GeoJSON с раскраской по атрибуту class)</td>
+            <td>Оцифровка геологической карты в QGIS</td>
+          </tr>
+          <tr>
+            <td><strong>Sentinel-2</strong></td>
+            <td>Мультиспектральный оптический снимок True Color (10 м)</td>
+            <td><a href="https://browser.dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Data Space</a></td>
+          </tr>
+          <tr>
+            <td><strong>Landsat</strong></td>
+            <td>Спутниковый снимок Landsat RGB (30 м)</td>
+            <td><a href="https://earthexplorer.usgs.gov/" target="_blank" rel="noopener">USGS EarthExplorer</a></td>
+          </tr>
+          <tr>
+            <td><strong>SRTM (30 м)</strong></td>
+            <td>Цифровая модель рельефа (высоты местности)</td>
+            <td><a href="https://earthexplorer.usgs.gov/" target="_blank" rel="noopener">USGS EarthExplorer</a></td>
+          </tr>
+          <tr>
+            <td><strong>NDVI</strong></td>
+            <td>Вегетационный индекс растительности</td>
+            <td>Расчёт в QGIS по каналам Sentinel-2</td>
+          </tr>
+          <tr>
+            <td><strong>Umbra (SAR)</strong></td>
+            <td>Радарный снимок синтезированной апертуры</td>
+            <td><a href="https://umbra.space/open-data/" target="_blank" rel="noopener">Umbra Open Data</a></td>
+          </tr>
+          <tr>
+            <td><strong>Детальный</strong></td>
+            <td>Снимок сверхвысокого разрешения</td>
+            <td><a href="https://imagery.hotosm.org/" target="_blank" rel="noopener">OpenAerialMap (HOTOSM)</a></td>
+          </tr>
+          <tr>
+            <td><strong>Векторы</strong></td>
+            <td>Населённые пункты (точки), реки (линии), границы/водоёмы (полигоны)</td>
+            <td>OpenStreetMap / Overpass Turbo</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Технологии</h2>
+      <ul>
+        <li><strong>Leaflet</strong> и <strong>georaster-layer-for-leaflet</strong> — отображение карты и GeoTIFF в браузере.</li>
+        <li><strong>QGIS</strong> — объединение каналов, расчёт индексов, привязка, обрезка и экспорт растров.</li>
+        <li><strong>HTML5 / CSS3 / JavaScript</strong> — интерфейс и управление слоями.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
